@@ -1,0 +1,1342 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --primary-color: #4b0082;
+    --secondary-color: #9370db;
+    --neutral-color: #e6e6fa;
+    --pure-black-color: #ffd700;
+    --surface-color: #ff69b4;
+}
+
+.parimary-btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background: var(--secondary-color);
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px 0;
+
+}
+
+button.btn.primary-btn:hover {
+    color: #ffffff;
+}
+
+.parimary2-btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px 0;
+    transition: 0.5s;
+}
+
+.parimary-btn2:hover {
+    color: white;
+
+}
+
+body {
+    background-color: #F7F7F7;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 600;
+}
+
+/* =========header section start================= */
+
+.header-top {
+    background: var(--primary-color);
+
+}
+
+.header-top-text {
+
+    color: white;
+    padding: 5px 100px;
+    text-align: center;
+}
+
+.header-top-text ul {
+    margin: 0;
+}
+
+.header-top-text ul li {
+    list-style: none;
+}
+
+.header-top-text ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 0 20px;
+
+}
+
+nav ul {
+    background-color: var(--neutral-color);
+    border-radius: 20px;
+    display: inline;
+    list-style: none;
+}
+
+nav ul li a {
+    color: rgb(0, 0, 0) !important;
+}
+
+
+.sign-btn {
+    border: 1px solid var(--primary-color);
+    display: inline;
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+
+.sign-btn:hover {
+    background: var(--primary-color);
+    transition: 0.5s;
+    color: white;
+}
+
+.sign-btn a:hover {
+    color: #ffffff;
+}
+
+
+/* =========header section end================= */
+
+
+/* // mobile Menu */
+.mobile-menu {
+    padding: 10px 0;
+}
+
+.navigation {
+    padding: 10px 0px 0 0;
+}
+
+
+.nav-menu-mobile .navigation ul {
+    list-style: none;
+    padding: 0;
+}
+
+.nav-menu-mobile .navigation ul li {
+    border-bottom: 1px solid #ddd;
+}
+
+.nav-menu-mobile .navigation ul li:hover {
+    background: var(--primary-color);
+    color: #FFFFFF;
+}
+
+.nav-menu-mobile .navigation ul li a {
+    color: #000;
+    font-weight: 600;
+}
+
+.nav-menu-mobile .navigation ul li a:hover {
+    color: #ffffff !important;
+}
+
+.nav-menu-mobile .navigation ul li a:hover {
+    color: var(--white-color);
+    font-weight: 600;
+}
+
+button.menu-bar-icon {
+    font-size: 33px;
+    border: none;
+    padding-top: 12px;
+}
+
+/* .menuicon{
+      text-align: right;      
+} */
+
+/* =========hero section start================= */
+
+
+.hero {
+    background-image: url(../images/hero.png);
+}
+
+
+.primary-btn {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+    transition: 0.5s;
+}
+
+.secondary-btn {
+    border: 1px solid var(--secondary-color);
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: 0.5s;
+    color: var(--secondary-color);
+}
+
+
+.secondary-btn:hover {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.hero-text h1 span {
+    font-weight: 600;
+}
+
+/* =========hero section End================= */
+/* =========Slick slider section start================= */
+.btn-choose {
+    border: 1px solid var(--secondary-color);
+    border-radius: 20px;
+    padding: 12px 19px;
+    color: var(--secondary-color);
+}
+
+.btn-choose:hover {
+    background: var(--secondary-color);
+    color: #ffffff;
+}
+
+.slick i {
+    font-size: 80px;
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.service_section {
+    text-decoration: none;
+    color: #000000;
+}
+.service_section:hover {
+   color: #ffffff;
+}
+.service_section img:hover {
+   color: #ffffff;
+}
+
+.slick i:hover {
+    color: #ffffff;
+}
+
+.slick {
+    border: 1px solid #CCCCCC;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.slick:hover {
+    background: var(--secondary-color);
+    color: #ffffff !important;
+}
+
+.slick img:hover {
+ 
+    color: #ffffff !important;
+}
+
+/* ========= Slick slider section End================= */
+
+/* ========= About us section Start================= */
+.aboutus-background {
+    background-color: #fff;
+}
+
+.aboutus-section {
+    padding-left: 90px;
+}
+
+.aboutus-body img {
+    padding-right: 15px;
+    height: 40px;
+    width: 22px;
+}
+
+.aboutus-body h2 {
+    font-weight: 600;
+}
+
+.respect {
+    padding: 15px 0;
+
+}
+
+.respect p {
+    padding: 15px;
+    margin-bottom: 0;
+}
+
+/* ========= About us section End================= */
+/* ========= educational section Start================= */
+.education-text {
+    letter-spacing: 5px;
+}
+
+.educational h2 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    line-height: 45px;
+}
+
+
+.educational-btn {
+    border: 1px solid var(--primary-color);
+    padding: 7px 30px;
+
+}
+
+.educational-btn2 {
+    border: 1px solid var(--primary-color);
+    padding: 7px 30px;
+
+}
+
+.educational-btn2:hover {
+    background: #DDEFFF;
+
+}
+
+.check-box .form-check {
+    padding-bottom: 10px;
+}
+
+.educatonal-vidio {
+    background-color: #ddefff;
+    padding: 20px 20px;
+    width: 93%;
+
+}
+
+
+/* ========= educational section End================= */
+
+
+
+/* ========= youtube section Start================= */
+
+.full_background {
+    background: var(--primary-color);
+    padding: 50px 0;
+}
+
+.youtube-sectin-img {
+    padding-top: 200px;
+}
+
+/* ========= youtube section end================= */
+/* ========= card section start ================= */
+.card {
+    border-radius: 15px;
+}
+
+.card-body h5 {
+
+    padding: 10px 0;
+}
+
+.card-body a {
+
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+
+}
+
+/* ========= card section end ================= */
+/* ========= service-hero section Start================= */
+.service_background {
+    background-image: url(../images/service\ hero.png);
+}
+
+.service-hero h1 {
+    color: #fff;
+    padding: 10px;
+
+}
+
+.service-hero-button {
+    padding: 10px;
+}
+
+/* ========= service-hero section End================= */
+
+/* =========  provide section Start================= */
+.provide_text {
+    width: 90%;
+
+}
+
+.provide_text h1 {
+    font-weight: 600;
+}
+
+.provide_text span {
+    color: #2490EB;
+}
+
+/* =========  provide section End================= */
+
+
+
+
+/* =========  service card section Start================= */
+
+.service-card {
+    background-color: var(--primary-color);
+    padding: 20px 15px;
+    text-align: center;
+    border-radius: 10px;
+    color: #fff;
+}
+
+.card-head h2 {
+    text-align: center;
+    padding: 30px 0;
+    font-weight: 600;
+}
+
+
+.service-card i {
+    background-color: var(--secondary-color);
+    height: 70px;
+    width: 70px;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.service-card p {
+    padding: 25px 0;
+    margin-bottom: 0;
+}
+
+/* =========  service card section End================= */
+
+
+
+/* =========  Advantages Resource section Start================= */
+.advantages_top h5 {
+    border-bottom: 2px solid var(--primary-color);
+    display: inline;
+    font-weight: 600;
+
+}
+
+.advantages p span {
+
+    padding-right: 15px;
+}
+
+/* =========  Advantages Resource section End================= */
+
+/* =========  Advantages Resource section Start================= */
+.dr-card-top h4 {
+
+    font-weight: 600;
+}
+
+.dr-list .dr-boy {
+    text-align: center;
+}
+
+.dr-list .dr-boy h4 {
+    font-weight: 600;
+}
+
+.dr-list .dr-boy p {
+    color: #2490EB;
+    ;
+}
+
+
+/* =========  Advantages Resource section End================= */
+
+/* =========  Advantages Resource section Start================= */
+.register-form-head h4 {
+    font-weight: 600;
+}
+
+/* =========  Advantages Resource section End================= */
+
+/* =========  CBT  section End================= */
+.service-text h1 {
+    padding: 30px 0px;
+    width: 90%;
+    font-weight: 600;
+}
+
+
+/* =========  CBT  section End================= */
+
+
+
+/* =========  header  section End================= */
+
+.service-card2 {
+    background-color: var(--secondary-color);
+    padding: 20px 15px;
+    text-align: center;
+    border-radius: 10px;
+    color: #fff;
+}
+
+
+
+
+.service-card2 i {
+    background-color: var(--primary-color);
+    height: 70px;
+    width: 70px;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.service-card2 p {
+    padding: 25px 35px;
+    margin-bottom: 0;
+
+}
+
+
+
+/* =========  header  section End================= */
+
+
+
+/* =========  Physical Therapy two  section Start ================= */
+.physical_background {
+    background-color: #fff;
+}
+
+
+
+.physical-service-card {
+    background-color: var(--secondary-color);
+    padding: 20px 15px;
+    text-align: center;
+    border-radius: 15px;
+    color: #fff;
+}
+
+
+
+.physical-service-card i {
+    background-color: var(--primary-color);
+    height: 70px;
+    width: 70px;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.physical-service-card p {
+    padding: 25px 5px;
+    margin-bottom: 0;
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.advantages h3 {
+    font-weight: 600;
+    padding: 20px 0;
+}
+
+/* =========  Physical Therapy two  section End================= */
+
+
+
+/* =========  Pharmacological Therapy  section Start ================= */
+
+
+/* =========  Physical Therapy   section End================= */
+
+
+
+/* =========  Physical Therapy two   section Start ================= */
+
+
+/* =========  Physical Therapy two   section End================= */
+
+
+
+/* =========  Register form page three  section Start ================= */
+
+
+/* =========  Register form page three  section End================= */
+
+
+/* ====page number Four End  css ====*/
+
+/* ====page number five start css ===*/
+
+
+/* =========  service four Hero  section Start ================= */
+
+.service-five-background {
+    background-image: url(../images/service\ hero.png);
+}
+
+.service-five h1 {
+    color: #fff;
+
+}
+
+/* =========  service four Hero  section End================= */
+
+
+/* =========  offer residential  section Start================= */
+.residential-text h2 {
+    font-weight: 600;
+    width: 70%;
+    padding-top: 50px;
+    line-height: 50px;
+}
+
+/* =========  offer residential  section End================= */
+
+
+
+/* =========  Treatment Programs one & two section Start ================= */
+
+.Programs_background {
+    background-color: #F0F7FF;
+}
+
+.card-head h2 span {
+    color: var(--secondary-color);
+    text-decoration: underline;
+}
+
+
+.card-section {
+    background-color: #fff;
+    border-radius: 15px;
+}
+
+.card-section-body .card-body p i {
+    padding-top: 10px;
+}
+
+.card-section-body .card-body p {
+    padding: 0 10px;
+    margin-bottom: 5px;
+}
+
+
+.card-section-body .card-body p span {
+    padding: 0 10px;
+    padding-top: 0px;
+}
+
+
+.card-section-body .card-body p {
+    display: flex;
+}
+
+/* =========  Treatment Programs one & two section End================= */
+
+
+
+/* =========  Additional services  section Start ================= */
+
+.additional-top h2 {
+    font-weight: 600;
+}
+
+.additional-body h5 {
+    font-weight: 600;
+    border-bottom: 4px solid var(--primary-color);
+    width: 38%;
+    padding: 10px 0;
+}
+
+.additional-body p {
+    background-color: var(--neutral-color);
+    padding: 15px;
+    display: block;
+
+}
+
+.additional-body p span {
+    padding: 0px 10px;
+}
+
+.additional_background {
+    background-color: #fff;
+}
+
+/* =========  Additional services & Register  section End================= */
+
+.register-section {
+    margin-top: 100px;
+}
+
+.register-form-head {
+    margin-top: 100px;
+}
+
+.register-form-head h2 {
+    font-weight: 600;
+    padding: 20px 0;
+}
+
+
+.register-service-card {
+    background-color: var(--neutral-color);
+    padding: 20px 15px;
+    text-align: center;
+    border-radius: 15px;
+    color: #fff;
+}
+
+.card-head h2 {
+    text-align: center;
+    padding: 30px 0;
+    font-weight: 600;
+}
+
+
+.register-service-card i {
+    background-color: var(--secondary-color);
+    height: 70px;
+    width: 70px;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.register-service-card p {
+    padding: 25px 15px;
+    margin-bottom: 0;
+    color: #000;
+    font-size: 25px;
+}
+
+
+/* =========  Additional services & Register  section End================= */
+
+
+/* ========= Register form section Start================= */
+
+/* ========= Register form section End================= */
+
+
+
+/* ====page number Five End  css ====*/
+
+/* ====page number Six End  css ====*/
+
+
+/* ========= service five Hero section Start================= */
+
+.service-hero-five {
+    background-image: url(../images/service\ hero.png);
+}
+
+.service-hero-five h1 {
+    color: #fff;
+    padding: 20px 0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+
+.provide_text h3 {
+
+    font-weight: 600;
+    line-height: 40px;
+}
+
+/* ========= service five Hero section End================= */
+
+
+/* ========= programs section Start================= */
+
+
+.card-program-body .card-body p {
+    padding: 0 10px;
+    margin-bottom: 5px;
+}
+
+
+.card-program-body .program-body p {
+    padding: 10px 20px;
+    text-align: center;
+}
+
+/* ========= programs section End================= */
+
+
+/* ========= Program stages section Start================= */
+
+.program_background {
+    background-color: #fff;
+}
+
+.service-stages-card {
+    background-color: var(--neutral-color);
+    padding: 20px 15px;
+    text-align: center;
+    border-radius: 15px;
+    color: #fff;
+}
+
+.card-head h2 {
+    text-align: center;
+    padding: 30px 0;
+    font-weight: 600;
+}
+
+
+.service-stages-card i {
+    background-color: var(--secondary-color);
+    height: 70px;
+    width: 70px;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.service-stages-card p {
+    padding: 25px 10px;
+    margin-bottom: 0;
+    color: #000;
+    font-size: 25px;
+    font-size: 18px;
+}
+
+
+
+/* ========= Program stages section End================= */
+
+
+/* ========= Advantages section Start================= */
+
+.advantage-top h2 {
+    padding: 20px 0;
+    font-weight: 600;
+
+}
+
+.advantage-body p {
+    background-color: var(--neutral-color);
+    display: block;
+    padding: 15px;
+}
+
+.advantage-body p i {
+    color: #2490EB;
+}
+
+.advantage-body p span {
+    padding: 0 10px;
+}
+
+
+.register-form-bg {
+    background-color: #fff;
+}
+
+/* ========= Advantages section End================= */
+
+
+/* ========= service-hero-five section Start================= */
+
+.service-hero-six {
+    background-image: url(../images/service\ hero.png);
+}
+
+.service-hero-six h1 {
+    color: #fff;
+    padding: 10px 0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+/* ========= service-hero-five section End================= */
+
+
+/* ========= suport service section Start================= */
+
+.card-section {
+    background-color: var(--neutral-color);
+    border-radius: 15px;
+}
+
+
+.card-suport-body {
+    padding: 30px;
+}
+
+.emearjency-number {
+    padding: 0 20px;
+}
+
+.suport-icon {
+    margin-top: 40px;
+}
+
+.card-suport-body>h5 {
+    width: 70%;
+    font-weight: 600;
+
+}
+
+.emearjency-number p {
+    margin-bottom: 0px;
+
+}
+
+.suport-icon i {
+    background-color: var(--primary-color);
+    display: inline;
+    height: 50px;
+    width: 50px;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.call-icon .emearjency-number {
+
+    color: #000000;
+    padding-left: 20px;
+}
+
+
+/* ========= suport service section End================= */
+
+
+/* ========= Type of suport section Start================= */
+
+/* ========= Type of suport section End================= */
+
+/*=====page seven end====*/
+
+/* ========= About us Hero section Start================= */
+
+/* ========= About us Hero section End================= */
+
+
+
+/* ========= About us section Start================= */
+.aboutus_background {
+    background-image: url(../images/service\ hero.png);
+}
+
+.value h5 {
+    font-weight: 600;
+    padding-top: 10px;
+}
+
+.abou-hero p {
+    font-weight: 600;
+}
+
+.abou-hero {
+    color: #fff;
+
+}
+
+.abou-hero h1 {
+    font-weight: 600;
+
+}
+
+.aboutus-icon i {
+    background-color: var(--primary-color);
+    display: inline;
+    height: 50px;
+    width: 50px;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.aboutus-icon .aboutus-icon-text p {
+
+    color: #000;
+    padding: 10px;
+}
+
+/* ========= About us section End================= */
+
+
+/* =========  Our Goals section Start================= */
+
+
+
+.goals_background {
+    background-color: #fff;
+}
+
+.goals-card-head h1 {
+    text-align: center;
+    padding: 10px 0;
+    font-weight: 600;
+}
+
+
+.service-goals-card {
+    background-color: #D7EDFF;
+    padding: 20px 35px;
+    border-radius: 15px;
+    color: #fff;
+    margin-top: 60px;
+}
+
+
+
+
+.service-goals-card h1 {
+    background-color: #A3D3FF;
+    height: 50px;
+    width: 50px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.service-goals-card p {
+
+    margin-bottom: 0;
+    color: #000;
+    font-size: 25px;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 0;
+}
+
+
+
+/* =========  Our Goals section End================= */
+
+
+
+/* ========= Psychiatrists section Start================= */
+
+/* ========= Psychiatrists section End================= */
+
+
+/*==Educational video==*/
+
+/* ========= Educational video section Start================= */
+
+.educational-section {
+    background-color: #fff;
+    border-radius: 15px;
+}
+
+.educational-section-body .card-body p i {
+    padding-top: 10px;
+}
+
+.educational-section-body .educational-body {
+    padding: 0 10px;
+    margin-bottom: 5px;
+}
+
+.card {
+    background-color: #ffffff;
+}
+
+.educational-body h5 {
+    font-weight: 600;
+}
+
+/* ========= Educational video section End================= */
+
+
+
+/* ========= Book section Start================= */
+.card {
+    height: 100%;
+}
+
+.card-video-body h6 {
+    font-weight: 600;
+}
+
+
+.card-video-body h5 {
+    font-weight: 600;
+}
+
+.online_class_bg {
+    background-color: var(--primary-color);
+
+}
+
+.online_class_text h1 {
+    font-weight: 600;
+    color: white;
+}
+
+/* ========= Book section End================= */
+
+
+/* ========= workshop section Start================= */
+
+.card-workshop-btn a button {
+    width: 100%;
+    display: inline-block;
+    padding: 10px 25px;
+    background: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px 0;
+    transition: 0.5s;
+}
+
+.workshop-card-section .card-workshop-body {
+    padding: 0px 15px;
+}
+
+.workshop-card-section .card-workshop-body p span {
+    padding: 0px 10px;
+}
+
+.workshop-card-section .card-workshop-body p i {
+    padding-top: 5px;
+    color: #2490EB;
+}
+
+.card-workshop-body h5 {
+    padding: 10px 0;
+    font-weight: 600;
+}
+
+
+.workshop-card-section {
+    background-color: #fff;
+    border-radius: 15px;
+}
+
+
+/* ========= workshop section End================= */
+
+/* ========= legal section Start================= */
+.legal h2 {
+    width: 60%;
+    font-weight: 600;
+}
+
+.legal p {
+    text-align: justify;
+}
+
+/* ========= legal section Start================= */
+/* ========= Training courses section Start================= */
+
+.vidio-button {
+    justify-content: space-between;
+}
+
+/* ========= Training courses section Start================= */
+.educational-video h1 {
+    font-weight: 600;
+}
+
+.certificates-bg {
+    background-color: #fff;
+}
+
+.certificates h1 {
+
+    font-weight: 600;
+}
+
+.vacancies {
+    padding: 0px 100px;
+}
+
+.Research h5 {
+    padding: 0 !important;
+}
+
+.Research p i {
+    padding-top: 5px !important;
+    color: #2490EB !important;
+}
+
+.Research-bg {
+    background-color: white !important;
+}
+
+.event-body h5 {
+    font-weight: 600;
+    padding-top: 5px;
+}
+
+/* ========= footer section Start================= */
+.footer_full_background {
+
+    background-color: #09243C;
+}
+
+.footer-backgorund {
+    background-color: var(--primary-color);
+    width: 100%;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.footer-top-text {
+    color: var(--secondary-color);
+    justify-content: center;
+}
+
+.footer-top-text p span {
+    color: #B3C0CE;
+}
+
+.footer-menu h5 {
+    color: #fff;
+    padding: 10px 0;
+}
+
+.footer-menu p {
+    color: #B3C0CE;
+
+}
+
+.input-group button {
+    background-color: #0d6efd !important;
+}
+
+.call-icon i {
+    background-color: var(--secondary-color);
+    display: inline;
+    height: 50px;
+    width: 50px;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+.subscribe {
+    width: 80%;
+}
+
+.call-icon .emearjency-number {
+
+    color: #fff;
+    padding-left: 20px;
+}
+
+.address {
+    width: 80%;
+}
+
+.footer-menu a button {
+    background-color: #2490EB;
+    padding: 10px 40px;
+    color: #fff;
+}
+
+.footer-menu ul {
+    padding: 0;
+}
+
+.footer-menu ul li {
+    list-style: none;
+    padding-bottom: 10px;
+    font-size: 13px;
+}
+
+.footer-menu ul a {
+    text-decoration: none;
+    color: #B3C0CE;
+
+}
+
+.footer-menu .subscribe-icon i {
+    background-color: #390062;
+    display: inline;
+    height: 50px;
+    width: 50px;
+    color: var(--secondary-color);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+
+}
+
+.footer-menu .subscribe-icon p {
+    padding: 0px 5px;
+}
+
+.input-group button {
+    background-color: #fff;
+}
+
+.sorcial-icon a {
+    background-color: var(--secondary-color);
+    display: inline;
+    height: 50px;
+    width: 50px;
+    color: var(--primary-color);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+/* ========= footer section End================= */
+
+
+
+/* =========  provide section Start================= */
+
+/* ========= provide section End================= */
+/* ========= youtube section Start================= */
+
+/* ========= youtube section End================= */

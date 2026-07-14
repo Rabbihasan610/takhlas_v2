@@ -1,0 +1,953 @@
+{
+    "home_hero": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Home - Hero",
+        "content": {
+            "images": { "image": { "size": "1920x720" } },
+            "title": "text", "title_ar": "text",
+            "sub_title": "text", "sub_title_ar": "text",
+            "description": "textarea", "description_ar": "textarea",
+            "search_placeholder": "text", "search_placeholder_ar": "text",
+            "button_text": "text", "button_text_ar": "text",
+            "search_url": "text",
+            "popular_label": "text", "popular_label_ar": "text"
+        },
+        "element": {
+            "title": "text", "title_ar": "text", "url": "text", "modal": true
+        }
+    },
+    "home_help_choice": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Home - Help Choice",
+        "content": {
+            "label": "text", "label_ar": "text",
+            "title": "text", "title_ar": "text",
+            "button_text": "text", "button_text_ar": "text"
+        },
+        "element": {
+            "icon": "icon", "tone": "text",
+            "title": "text", "title_ar": "text",
+            "description": "textarea", "description_ar": "textarea",
+            "url": "text", "modal": false
+        }
+    },
+    "home_conditions": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Home - Popular Conditions",
+        "content": {
+            "title": "text", "title_ar": "text",
+            "button_text": "text", "button_text_ar": "text", "button_url": "text"
+        },
+        "element": {
+            "title": "text", "title_ar": "text", "url": "text", "modal": true
+        }
+    },
+    "home_need_help": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Home - I Need Help With",
+        "content": {
+            "title": "text", "title_ar": "text",
+            "button_text": "text", "button_text_ar": "text", "button_url": "text"
+        },
+        "element": {
+            "icon": "icon", "title": "text", "title_ar": "text",
+            "items": "textarea", "items_ar": "textarea", "url": "text", "modal": false
+        }
+    },
+    "home_consultations": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Home - Professional Consultations",
+        "content": {
+            "title": "text", "title_ar": "text",
+            "button_text": "text", "button_text_ar": "text"
+        },
+        "element": {
+            "icon": "icon",
+            "title": "text", "title_ar": "text",
+            "description": "textarea", "description_ar": "textarea",
+            "url": "text", "modal": false
+        }
+    },
+    "home_appointment": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Home - Appointment",
+        "content": {
+            "images": { "image": { "size": "650x650" } },
+            "label": "text", "label_ar": "text",
+            "title": "text", "title_ar": "text",
+            "image_alt": "text", "image_alt_ar": "text",
+            "button_text": "text", "button_text_ar": "text", "button_url": "text"
+        },
+        "element": {
+            "title": "text", "title_ar": "text", "modal": true
+        }
+    },
+    "home_recovery_programs": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Home - Recovery Programs",
+        "content": { "title": "text", "title_ar": "text" },
+        "element": {
+            "number": "text", "title": "text", "title_ar": "text",
+            "description": "textarea", "description_ar": "textarea", "modal": false
+        }
+    },
+    "home_how_it_works": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Home - How It Works",
+        "content": {
+            "title": "text", "title_ar": "text",
+            "sub_title": "textarea", "sub_title_ar": "textarea"
+        },
+        "element": {
+            "icon": "icon", "title": "text", "title_ar": "text",
+            "description": "textarea", "description_ar": "textarea", "modal": false
+        }
+    },
+    "home_why_choose": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Home - Why Choose Takhlas",
+        "content": {
+            "images": { "image": { "size": "650x560" } },
+            "title": "text", "title_ar": "text",
+            "image_alt": "text", "image_alt_ar": "text"
+        },
+        "element": {
+            "title": "text", "title_ar": "text", "modal": true
+        }
+    },
+    "home_recovery_cta": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Home - Recovery Call To Action",
+        "content": {
+            "title": "text", "title_ar": "text",
+            "description": "textarea", "description_ar": "textarea",
+            "button_text": "text", "button_text_ar": "text", "button_url": "text"
+        }
+    },
+    "breadcrumb": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Breadcrumb Section",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "1350x360"
+                }
+            }
+        }
+    },
+    "hero_section": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Hero Section",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "1920x700"
+                }
+            },
+            "title": "text",
+            "title_ar": "text",
+            "sub_title": "text",
+            "sub_title_ar": "text",
+            "button_text": "text",
+            "button_text_ar": "text",
+            "button_url": "text"
+        }
+    },
+    "about_us": {
+        "builder": true,
+        "no_selection": false,
+        "name": "About us",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "538x370"
+                }
+            },
+            "heading": "text",
+            "heading_ar": "text",
+            "description": "text",
+            "description_ar": "text"
+        },
+        "element": {
+            "images": {
+                "image": {
+                    "size": "80x80"
+                }
+            },
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+
+    "educational_resource" : {
+        "builder": true,
+        "no_selection": false,
+        "name": "Educational Resource",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "538x370"
+                }
+            },
+            "title_top": "text",
+            "title_top_ar": "text",
+            "title_first": "text",
+            "title_first_ar": "text",
+            "title_middle": "text",
+            "title_middle_ar": "text",
+            "title_last": "text",
+            "title_last_ar": "text",
+            "button_text": "text",
+            "button_text_ar": "text",
+            "education_button_text": "text",
+            "education_button_text_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+
+    "workshop_process": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Workshop Process",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "1321x282"
+                }
+            },
+            "title": "text",
+            "title_ar": "text",
+            "video_url": "text"
+        }
+    },
+
+    "private_service_center": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Private Service Center",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "538x370"
+                }
+            },
+            "content": "textarea-nic",
+            "content_ar": "textarea-nic"
+        }
+    },
+
+    "consultation" : {
+        "builder": true,
+        "no_selection": true,
+        "name": "Consultation",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "icon": "icon",
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+
+    "advantages_of_consultation" : {
+        "builder": true,
+        "no_selection": true,
+        "name": "Advantages of Consultation",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "icon": "icon",
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+
+    "cognitive_service_center": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Cognitive Behavioral Therapy (CBT) Service Center",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "538x370"
+                }
+            },
+            "content": "text",
+            "content_ar": "text"
+        }
+    },
+
+    "cbt_section" : {
+        "builder": true,
+        "no_selection": true,
+        "name": "CBT section",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "icon": "icon",
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+
+    "benefits_of_cbt" : {
+        "builder": true,
+        "no_selection": true,
+        "name": "Benefits of CBT and DBT",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "icon": "icon",
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+
+     "basic_steps_of_treatment" : {
+        "builder": true,
+        "no_selection": true,
+        "name": "Basic Steps of Treatment",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "icon": "icon",
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+
+     "physical_therapy_type" : {
+        "builder": true,
+        "no_selection": true,
+        "name": "Physical Therapy Type",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "icon": "icon",
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+
+    "pysical_therapy_benefits" : {
+        "builder": true,
+        "no_selection": true,
+        "name": "Physical Therapy Benefits",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "icon": "icon",
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+
+
+    "pysical_therapy_service" : {
+        "builder": true,
+        "no_selection": true,
+        "name": "Physical Therapy Benefits",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "icon": "icon",
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+
+    "blog": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Blog Section",
+        "content": {
+            "title": "text",
+            "title_ar": "text",
+            "sub_title": "text",
+            "sub_title_ar": "text"
+        }
+    },
+    "social_media": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Social Media With Contact",
+        "element": {
+            "name": "text",
+            "link": "text",
+            "icon": "icon",
+            "modal": true
+        }
+    },
+    "contact_information": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Contact",
+        "content": {
+            "address": "text",
+            "address_ar": "text",
+            "email": "text",
+            "mobile": "text"
+        }
+    },
+    "slider": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Slider Section",
+        "element": {
+            "images": {
+                "image": {
+                    "size": "1368x350"
+                },
+                "image_ar": {
+                    "size": "1368x350"
+                }
+            },
+            "link": "text",
+            "modal": false
+        }
+    },
+    "workshop_page_top": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Workshop Page Top",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "1920x300"
+                }
+            },
+            "title": "text",
+            "title_ar": "text"
+        }
+    },
+    "jobs": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Jobs Section",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "images": {
+                "image": {
+                    "size": "377x250"
+                }
+            },
+            "title": "text",
+            "title_ar": "text",
+            "link": "text",
+            "modal": false
+        }
+    },
+    "certificate": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Professional certificates",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "425x300"
+                }
+            },
+            "title": "text",
+            "title_ar": "text",
+            "sub_title": "text",
+            "sub_title_ar": "text"
+        }
+    },
+    "practical": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Practical Training",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "645x400"
+                }
+            },
+            "title": "text",
+            "title_ar": "text",
+            "sub_title": "text",
+            "sub_title_ar": "text"
+        }
+    },
+    "sports_events": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Sports events and participation",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "650x350"
+                }
+            },
+            "title": "text",
+            "title_ar": "text"
+        }
+    },
+    "legal_department": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Legal Department",
+        "element": { 
+            "title": "text",
+            "title_ar": "text",
+            "description": "textarea-nic",
+            "description_ar": "textarea-nic",
+            "modal": false
+        }
+    },
+    "our_goal": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Our Goal",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+    "psychological_support_via_phone": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Psychological support via Phone",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "value": "text",
+            "value_ar": "text",
+            "icon": "icon",
+            "modal": true
+        }
+    },
+    "psychological_support_via_email": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Psychological support via Email",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "value": "text",
+            "value_ar": "text",
+            "icon": "icon",
+            "modal": true
+        }
+    },
+    "psychological_support_via_messenger": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Psychological support via Messenger",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "value": "text",
+            "value_ar": "text",
+            "icon": "icon",
+            "modal": true
+        }
+    },
+    "psychological_support_types": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Psychological support types",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "images": {
+                "image": {
+                    "size": "100x100"
+                }
+            },
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+    "psychological_how_to_get_support": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Psychological How to get support",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "icon": "icon",
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+    "psychological_benefits": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Psychological benefits",
+        "content": {
+            "title": "text",
+            "title_ar": "text",
+            "images": {
+                "image_top": {
+                    "size": "430x295"
+                },
+                "image_bottom": {
+                    "size": "430x295"
+                }
+            }
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+    "recovery_services_banner": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Recovery Services Banner",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "650x400"
+                }
+            },
+            "title": "text",
+            "title_ar": "text"
+        }
+    },
+
+    "types_of_programs" : {
+        "builder": true,
+        "no_selection": false,
+        "name": "Types of programs",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "images": {
+                "image": {
+                    "size": "100x100"
+                }
+            },
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+    "program_stages" : {
+        "builder": true,
+        "no_selection": true,
+        "name": "Program stages",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "icon": "icon",
+            "modal": true
+        }
+    },
+    "program_advantages" : {
+        "builder": true,
+        "no_selection": true,
+        "name": "Program Advantages",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+    "program_condition" : {
+        "builder": true,
+        "no_selection": true,
+        "name": "Program Condition",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+    "residential_service_banner": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Residential Service Banner",
+        "content": {
+            "images": {
+                "image": {
+                    "size": "300x300"
+                }
+            },
+            "title": "text",
+            "title_ar": "text"
+        }
+    },
+    "residential_treatment_programs": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Residential Treatment Programs",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "images": {
+                "image": {
+                    "size": "300x300"
+                }
+            },
+            "title": "text",
+            "title_ar": "text",
+            "description": "textarea-nic",
+            "description_ar": "textarea-nic",
+            "modal": false
+        }
+    },
+    "outpatient_treatment_programs": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Outpatient Treatment Programs",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "images": {
+                "image": {
+                    "size": "300x300"
+                }
+            },
+            "title": "text",
+            "title_ar": "text",
+            "description": "textarea-nic",
+            "description_ar": "textarea-nic",
+            "modal": false
+        }
+    },
+    "outpatient_additional_services": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Outpatient Additional services",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+    "residential_additional_services": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Residential Additional services",
+        "content": {
+            "title": "text",
+            "title_ar": "text",
+            "images": {
+                "image_top": {
+                    "size": "495x295"
+                },
+                "image_bottom": {
+                    "size": "495x295"
+                }
+            }
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "icon": "icon",
+            "modal": true
+        }
+    },
+    "residential_how_to_register": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Residential How to Register",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "icon": "icon",
+            "modal": true
+        }
+    },
+    "workshop_objectives": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Workshop Objectives",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+    "workshop_requirements": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Workshop Requirements",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+    "workshop_duration_schedule": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Workshop Duration Schedule",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+    "professional_certificates":
+    {
+        "builder": true,
+        "no_selection": true,
+        "name": "Professional certificates",
+        "content": {
+            "title": "text",
+            "title_ar": "text",
+            "description": "text",
+            "description_ar": "text",
+            "images": {
+                "image": {
+                    "size": "300x300"
+                }
+            }
+        }
+    },
+    "practical_training":
+    {
+        "builder": true,
+        "no_selection": true,
+        "name": "Practical Training",
+        "content": {
+            "title": "text",
+            "title_ar": "text",
+            "description": "text",
+            "description_ar": "text",
+            "images": {
+                "image": {
+                    "size": "300x300"
+                }
+            }
+        }
+    },
+    "resources":
+    {
+        "builder": true,
+        "no_selection": true,
+        "name": "Resources",
+        "content": {
+            "title": "text",
+            "title_ar": "text"
+        },
+        "element": {
+            "title": "text",
+            "title_ar": "text",
+            "modal": true
+        }
+    },
+    "sports_events_and_participation": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Sports events and participation",
+        "content": {
+            "title": "text",
+            "title_ar": "text",
+            "images": {
+                "image": {
+                    "size": "350x250"
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,108 @@
+ /* Extra small devices (phones, less than 576px) */
+ @media (max-width: 576px) {
+       .header-top-text {
+             padding: 5px 10px;
+       }
+
+       .header-top-text ul li a {
+             padding: 0;
+       }
+
+       .aboutus-section {
+
+             padding: 5px 4px;
+       }
+
+
+       .service-hero h1 {
+             padding: 0px;
+       }
+
+       .service-hero-button {
+             padding: 0px;
+       }
+
+
+
+       .service-text h1 {
+             width: 100%;
+       }
+
+       .dr-card-top h4 {
+             width: 100%;
+
+       }
+
+       .service-hero-button {
+             padding: 10px;
+       }
+
+       .service-five h1 {
+             /* color: #fff; */
+             padding: 0;
+       }
+
+       .residential-text h2 {
+
+             width: 100%;
+
+       }
+
+       .additional-body h5 {
+
+             width: 100%;
+
+       }
+
+       .service-hero-five h1 {
+             padding: 5px;
+       }
+
+       .provide_text h2 {
+             width: 100%;
+
+       }
+
+       .register-form-head {
+             margin-top: 0px;
+       }
+
+       .legal h2 {
+             width: 100%;
+
+       }
+
+       .vacancies {
+             padding: 0px;
+       }
+
+       .address {
+             width: 100%;
+       }
+
+ }
+
+ /* Small devices (phones, 576px and up) */
+ @media (min-width: 576px) and (max-width: 767.98px) {
+       /* Your CSS here */
+ }
+
+ /* Medium devices (tablets, 768px and up) */
+ @media (min-width: 768px) and (max-width: 991.98px) {
+       /* Your CSS here */
+ }
+
+ /* Large devices (desktops, 992px and up) */
+ @media (min-width: 992px) and (max-width: 1199.98px) {
+       /* Your CSS here */
+ }
+
+ /* Extra large devices (large desktops, 1200px and up) */
+ @media (min-width: 1200px) and (max-width: 1399.98px) {
+       /* Your CSS here */
+ }
+
+ /* XXL devices (extra large screens, 1400px and up) */
+ @media (min-width: 1400px) {
+       /* Your CSS here */
+ }

@@ -1,0 +1,1 @@
+<section class="home-section recovery-programs-section"> <div class="home-container"> <h2>Recovery Programs</h2> <div class="program-timeline"> @foreach ($programs as $program) <article> <span>{{ $program['number'] }}</span> <h3>{{ $program['title'] }}</h3> <p>{{ $program['text'] }}</p> </article> @endforeach </div> </div> </section>
